@@ -8,7 +8,7 @@
 
 ![Normal](https://raw.githubusercontent.com/sakapon/Tools-2014/master/Images/PortraitClip/Normal.png)
 
-#### Drag Portrait
+#### Move Portrait
 * Drag the clipped image by mouse or touch
 
 #### Window Mode
