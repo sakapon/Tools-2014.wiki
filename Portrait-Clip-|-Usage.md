@@ -8,6 +8,6 @@
 #### Drag image
 * Drag the clipped image by mouse or touch
 
-#### Right-click to show the window
+#### Right-click to switch to window mode
 * Resize the window (zoom the image)
 * Close the window, to exit
