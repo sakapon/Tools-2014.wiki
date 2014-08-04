@@ -1,4 +1,4 @@
-Clip a person (remove background) from the camera capture.
+Clip a person (remove background) from the camera capture, using Kinect for Windows.
 
 * [Features](Portrait-Clip-%7C-Features)
 * [Setup](Portrait-Clip-%7C-Setup)
