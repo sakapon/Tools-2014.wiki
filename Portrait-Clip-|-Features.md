@@ -2,5 +2,5 @@
 * Clip a person (remove background) from the camera capture
 * Zoom (resize the window)
 
-#### Future plans
+#### Future Plans
 * Set the frame rate
