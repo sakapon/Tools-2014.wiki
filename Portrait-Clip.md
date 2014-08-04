@@ -1,2 +1,2 @@
-* [Setup](Setup)
-* [Usage](Usage)
+* [Setup](Portrait-Clip-%7C-Setup)
+* [Usage](Portrait-Clip-%7C-Usage)
