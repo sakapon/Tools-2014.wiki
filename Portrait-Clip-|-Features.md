@@ -1,6 +1,6 @@
 #### Features
 * Clip a person (remove background) from the camera capture
-* Zoom (set the window size)
+* Zoom (resize the window)
 
 #### Future
 * Set the frame rate
