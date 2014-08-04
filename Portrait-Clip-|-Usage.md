@@ -13,7 +13,7 @@
 
 #### Window Mode
 * Right-click to switch to window mode
-* Drag the border, to resize the window (zoom the image)
+* Drag the border, to zoom the portrait (resize the window)
 * Click [x] button, to exit
 
 ![Window](https://raw.githubusercontent.com/sakapon/Tools-2014/master/Images/PortraitClip/Window.png)  
