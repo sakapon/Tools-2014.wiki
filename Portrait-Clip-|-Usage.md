@@ -1,5 +1,5 @@
 #### Get Started
-* Connect the Kinect device to a USB port of the computer.
+* Connect the Kinect device to a USB port on the computer.
 * Execute PortraitClip.exe.
 
 #### Display Portrait
