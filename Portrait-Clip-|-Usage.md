@@ -9,10 +9,10 @@
 ![Normal](https://raw.githubusercontent.com/sakapon/Tools-2014/master/Images/PortraitClip/Normal.png)
 
 #### Move Portrait
-* Drag the clipped image by mouse or touch.
+* Drag the portrait by mouse or touch.
 
 #### Window Mode
-* Right-click to switch to window mode.
+* Right-click on the portrait, to switch to window mode.
 * Drag the border, to zoom the portrait (resize the window).
 * Click [x] button, to exit.
 
