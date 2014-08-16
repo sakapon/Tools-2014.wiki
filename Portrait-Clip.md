@@ -7,4 +7,4 @@ Kinect for Windows を使用して、カメラの画像から人物の部分を�
 * [Usage](Portrait-Clip-%7C-Usage)
 * [Scenario](Portrait-Clip-%7C-Scenario)
 
-![Usage](https://raw.githubusercontent.com/sakapon/Tools-2014/master/Images/PortraitClip/Usage-Animation.png)
+![Usage](https://raw.githubusercontent.com/sakapon/Tools-2014/master/Images/PortraitClip/Usage-Animation.gif)
