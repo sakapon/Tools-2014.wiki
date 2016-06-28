@@ -1,10 +1,10 @@
 ### System Requirements
 
 #### Operating System
-* Windows 7, Windows 8, Windows 8.1
+* Windows 7, Windows 8, Windows 8.1, Windows 10
 
 #### Hardware
-* Kinect for Windows (v1)
+* [Kinect for Windows v1](https://www.microsoftstore.com/store/msjp/ja_JP/pdp/productID.295814900)
 
 ### Software Setup
 * [.NET Framework 4.5](http://www.microsoft.com/en-us/download/details.aspx?id=30653)
